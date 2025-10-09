@@ -1,0 +1,17 @@
+//Header
+#include <stdio.h>
+// function parent
+int main(void)
+{ 
+//variables
+float appleMount = 3;
+float pplMount = 6;
+float sum = appleMount / pplMount;
+//statements
+printf("Answer:%.1f", sum);
+//return
+return 0;
+}
+
+
+
