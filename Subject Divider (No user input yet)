@@ -1,17 +1,14 @@
-//Header
+//libraryHead
 #include <stdio.h>
-// function parent
+//parentFunction
 int main(void)
-{ 
+{
 //variables
-float appleNum = 3;
-float pplNum = 6;
-float sum = appleNum / pplNum;
+float num1 = 3;
+float num2 = 20;
+float sum = num2 / num1;
 //statements
 printf("Answer:%.1f", sum);
 //return
 return 0;
 }
-
-
-
