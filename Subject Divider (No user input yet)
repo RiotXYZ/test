@@ -4,9 +4,9 @@
 int main(void)
 { 
 //variables
-float appleMount = 3;
-float pplMount = 6;
-float sum = appleMount / pplMount;
+float appleNum = 3;
+float pplNum = 6;
+float sum = appleNum / pplNum;
 //statements
 printf("Answer:%.1f", sum);
 //return
